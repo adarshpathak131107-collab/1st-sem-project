@@ -1,0 +1,72 @@
+[
+    {
+        "slot_number": 1,
+        "vehicle_number": "RJ14AB123",
+        "parked_at": "2026-12-26T21:04:31",
+        "is_occupied": true,
+        "vehicle_type": "Car"
+    },
+    {
+        "slot_number": 2,
+        "vehicle_number": null,
+        "parked_at": null,
+        "is_occupied": false,
+        "vehicle_type": "Car"
+    },
+    {
+        "slot_number": 3,
+        "vehicle_number": null,
+        "parked_at": null,
+        "is_occupied": false,
+        "vehicle_type": "Car"
+    },
+    {
+        "slot_number": 4,
+        "vehicle_number": null,
+        "parked_at": null,
+        "is_occupied": false,
+        "vehicle_type": "Car"
+    },
+    {
+        "slot_number": 5,
+        "vehicle_number": null,
+        "parked_at": null,
+        "is_occupied": false,
+        "vehicle_type": "Car"
+    },
+    {
+        "slot_number": 6,
+        "vehicle_number": "RJ14AP1316",
+        "parked_at": "2026-12-26T21:31:28",
+        "is_occupied": true,
+        "vehicle_type": "Bike"
+    },
+    {
+        "slot_number": 7,
+        "vehicle_number": null,
+        "parked_at": null,
+        "is_occupied": false,
+        "vehicle_type": "Bike"
+    },
+    {
+        "slot_number": 8,
+        "vehicle_number": null,
+        "parked_at": null,
+        "is_occupied": false,
+        "vehicle_type": "Bike"
+    },
+    {
+        "slot_number": 9,
+        "vehicle_number": null,
+        "parked_at": null,
+        "is_occupied": false,
+        "vehicle_type": "Bike"
+    },
+    {
+        "slot_number": 10,
+        "vehicle_number": null,
+        "parked_at": null,
+        "is_occupied": false,
+        "vehicle_type": "Bike"
+    }
+]
